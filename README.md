@@ -240,3 +240,7 @@ my-sovereign-lab/
 ---
 
 *Infrastructure is constantly evolving. See main Dinaverse repository for latest portfolio.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for exact file-level scope and exclusions.
